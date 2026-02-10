@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"C:/Users/alenj/Desktop/PROJECT/fraud_detection/venv/Scripts/python.exe\" -m jupyter nbconvert --to notebook --execute \"C:/Users/alenj/Desktop/PROJECT/fraud_detection/fraud_detection.ipynb\" --output fraud_detection_executed.ipynb --ExecutePreprocessor.timeout=600)",
+      "Bash(\"C:/Users/alenj/Desktop/PROJECT/fraud_detection/venv/Scripts/python.exe\" -c:*)"
+    ]
+  }
+}
